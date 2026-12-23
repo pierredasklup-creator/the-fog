@@ -1,0 +1,14 @@
+import { chromium } from 'playwright';
+import http from 'node:http'; import { readFile } from 'node:fs/promises'; import { extname, join } from 'node:path';
+const root = '/home/user/the-fog/site';
+const types = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.png': 'image/png', '.jpg': 'image/jpeg', '.svg': 'image/svg+xml', '.mp4': 'video/mp4' };
+const server = http.createServer(async (req, res) => { try { const p = join(root, decodeURIComponent(req.url.split('?')[0]).replace(/\/$/, '/index.html')); const b = await readFile(p); res.writeHead(200, { 'content-type': types[extname(p)] || 'application/octet-stream' }); res.end(b); } catch { res.writeHead(404); res.end(); } }).listen(0);
+const b = await chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader'] });
+const p = await b.newPage({ viewport: { width: 1440, height: 900 } });
+p.on('pageerror', e => console.log('ERR', e.message));
+await p.goto(`http://localhost:${server.address().port}/#map`);
+await p.waitForTimeout(1500);
+await p.evaluate(() => document.querySelector('.mapwrap').scrollIntoView());
+await p.waitForTimeout(6000);
+await p.screenshot({ path: process.argv[2] });
+await b.close(); server.close();

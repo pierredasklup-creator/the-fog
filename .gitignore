@@ -1,0 +1,6 @@
+node_modules/
+.keys/
+film/frames/
+film/tmp/
+*.log
+/THE-FOG-trailer.mp4

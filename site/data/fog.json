@@ -1,0 +1,1302 @@
+{
+ "generatedFor": "2026-12-23",
+ "source": "simulated",
+ "live": false,
+ "baseline": "AtlasZEC snapshot · 17 Dec 2026 · block 3,686,831",
+ "snapshot": {
+  "height": 3693167,
+  "time": 1797984000,
+  "source": "simulated",
+  "pools": {
+   "sprout": 12224,
+   "sapling": 241245.0412,
+   "orchard": 208863.2426,
+   "ironwood": 4461008.4584
+  },
+  "supply": 17109900,
+  "transparent": 12186559.2578
+ },
+ "agents": [
+  {
+   "id": "watchman",
+   "name": "The Watchman",
+   "role": "Stands at the turnstile. Counts what goes in and what comes out.",
+   "voice": "terse, nocturnal",
+   "glyph": "◐",
+   "publicKey": "fbe4e67099f0052947a853cdc6d4fb83940eb74cef5ef48d08917f8064d1586b"
+  },
+  {
+   "id": "census",
+   "name": "The Census",
+   "role": "Weighs each pool. Measures how big the crowd is that you hide in.",
+   "voice": "precise, patient",
+   "glyph": "◎",
+   "publicKey": "c20fea18563b9aa61d5b5e5b005bd1dd4dd641dfb288acca7a892909afaf6ce1"
+  },
+  {
+   "id": "cartographer",
+   "name": "The Cartographer",
+   "role": "Maps the visible side: transparent paths and the big crossings.",
+   "voice": "spatial, curious",
+   "glyph": "◇",
+   "publicKey": "63b643e794f3b39806d6b10054e41223350a7b3dda8cfa5e11e7f78a64394f6d"
+  },
+  {
+   "id": "herald",
+   "name": "The Herald",
+   "role": "Writes the day down in plain English, once a day, for everyone.",
+   "voice": "warm, plain",
+   "glyph": "✦",
+   "publicKey": "2271eae9919cd1a6853510fbd8af450631b4fd04a6a883f64e9e410274c068b9"
+  }
+ ],
+ "reports": [
+  {
+   "v": 1,
+   "report": {
+    "agent": "watchman",
+    "kind": "turnstile",
+    "height": 3693167,
+    "time": 1797984000,
+    "title": "20,758 ZEC in, 19,503 ZEC out",
+    "body": "Over 1152 blocks, 20,758 ZEC walked into the fog and 19,503 ZEC walked out. Net into the fog: 1,255 ZEC. Another 3,805 ZEC moved from the sealed Orchard pool to Ironwood. What happened inside, I cannot say. No one can.",
+    "data": {
+     "blocks": 1152,
+     "in": {
+      "sprout": 0,
+      "sapling": 2421.9579,
+      "orchard": 0,
+      "ironwood": 22141.32
+     },
+     "out": {
+      "sprout": 0,
+      "sapling": 3246.1274,
+      "orchard": 4879.8246,
+      "ironwood": 15182.4429
+     },
+     "net": {
+      "sprout": 0,
+      "sapling": -824.1695,
+      "orchard": -4879.8246,
+      "ironwood": 6958.8771
+     },
+     "shielded": 20758.0896,
+     "deshielded": 19503.2066,
+     "migrated": 3805.1883
+    }
+   },
+   "hash": "54e2b90bb0d1ca569d93d1ce29973e25bc5b5db5b1927558721ee88afb87776b",
+   "memo": "FOG1|watchman|turnstile|3693167|54e2b90bb0d1ca569d93d1ce29973e25bc5b5db5b1927558721ee88afb87776b",
+   "signer": "fbe4e67099f0052947a853cdc6d4fb83940eb74cef5ef48d08917f8064d1586b",
+   "sig": "d2be01ab134c74ba72a28d6b64ef6b33b6c74c7137f60306e9085c5658d22644812370cc3a95b990683cb63cafe1262bbfa69862759f1cf62ccd55b1530c7d05",
+   "alg": "ed25519(sha256(canonical(report)))"
+  },
+  {
+   "v": 1,
+   "report": {
+    "agent": "census",
+    "kind": "census",
+    "height": 3693167,
+    "time": 1797984000,
+    "title": "4,923,341 ZEC in the fog · 28.77% of supply",
+    "body": "Ironwood holds 90.61% of all shielded ZEC. Sapling 4.90%. Orchard, sealed since July, still holds 208,863 ZEC and drains about 4,880 a day; at this pace it empties in roughly 43 days. Sprout is a quiet 12,224. Crowd size is a proxy: we count crossings and weigh value, never notes or people.",
+    "data": {
+     "pools": {
+      "sprout": 12224,
+      "sapling": 241245.0412,
+      "orchard": 208863.2426,
+      "ironwood": 4461008.4584
+     },
+     "share": 0.287748,
+     "mix": {
+      "sprout": 0.0024828669474820245,
+      "sapling": 0.04900027315440276,
+      "orchard": 0.042423072774497673,
+      "ironwood": 0.9060937871236174
+     },
+     "crowd": {
+      "sprout": {
+       "value": 12224,
+       "crossings": 0,
+       "sealed": true,
+       "index": 4.09,
+       "net": 0
+      },
+      "sapling": {
+       "value": 241245.0412,
+       "crossings": 624,
+       "sealed": false,
+       "index": 50,
+       "net": -824.1695
+      },
+      "orchard": {
+       "value": 208863.2426,
+       "crossings": 665,
+       "sealed": true,
+       "index": 49.91,
+       "net": -4879.8246
+      },
+      "ironwood": {
+       "value": 4461008.4584,
+       "crossings": 4350,
+       "sealed": false,
+       "index": 80.37,
+       "net": 6958.8771
+      }
+     },
+     "orchardDrain": {
+      "blocks": 49307,
+      "days": 42.8,
+      "perDay": 4879.8
+     }
+    }
+   },
+   "hash": "d8f0874d1fd44b870439fb0eeab6f8f313ead0d0db9b9a2f83d942fea6c7f445",
+   "memo": "FOG1|census|census|3693167|d8f0874d1fd44b870439fb0eeab6f8f313ead0d0db9b9a2f83d942fea6c7f445",
+   "signer": "c20fea18563b9aa61d5b5e5b005bd1dd4dd641dfb288acca7a892909afaf6ce1",
+   "sig": "1483966c290035176f0a591ab4c81c163ebae85f334ccd7cc448ea5b8a43bcbdd622b406a211193ef6979c6df130eda5fcbec3922de9cd879e634c7992819804",
+   "alg": "ed25519(sha256(canonical(report)))"
+  },
+  {
+   "v": 1,
+   "report": {
+    "agent": "cartographer",
+    "kind": "map",
+    "height": 3693167,
+    "time": 1797984000,
+    "title": "23,139 visible paths, 5087 crossings",
+    "body": "The open side moved 74,197 ZEC along 23,139 visible paths. The busiest door into the dark was Ironwood. The largest single crossing: 73 ZEC, transparent → sapling, block 3692452.",
+    "data": {
+     "transparentCount": 23139,
+     "transparentVolume": 74196.7792,
+     "crossings": 5087,
+     "largest": {
+      "id": "d7a91f77190d0a92",
+      "kind": "shield",
+      "from": "transparent",
+      "to": "sapling",
+      "amount": 73.3469,
+      "height": 3692452
+     },
+     "in": {
+      "sprout": 0,
+      "sapling": 2421.9579,
+      "orchard": 0,
+      "ironwood": 22141.32
+     }
+    }
+   },
+   "hash": "18fbd26f475e31c4608d1869ca52c92c5a8e1443808e7b38fedc3aa5d454a931",
+   "memo": "FOG1|cartographer|map|3693167|18fbd26f475e31c4608d1869ca52c92c5a8e1443808e7b38fedc3aa5d454a931",
+   "signer": "63b643e794f3b39806d6b10054e41223350a7b3dda8cfa5e11e7f78a64394f6d",
+   "sig": "aa7da24eb1b9f8ee840dcb3df287594f01819370f79bf2cdc3d458188d806bae80b7880e2ee431d69b5790346045a7e9ab5674e6812a4c3e5c2b0b6f85800301",
+   "alg": "ed25519(sha256(canonical(report)))"
+  },
+  {
+   "v": 1,
+   "report": {
+    "agent": "herald",
+    "kind": "briefing",
+    "height": 3693167,
+    "time": 1797984000,
+    "title": "2026-12-22: The fog grew today",
+    "body": "The fog grew today. 20,752 ZEC went in and 19,499 came out, a net gain of 1,253 ZEC. About as busy as yesterday. About 4,923,341 ZEC now rests where no one can watch it. 3,808 ZEC left the old Orchard pool for Ironwood. As always: we saw the doors, never the rooms.",
+    "data": {
+     "day": "2026-12-22",
+     "digest": {
+      "day": "2026-12-22",
+      "from": 3692015,
+      "to": 3693166,
+      "blocks": 1152,
+      "shielded": 20752.0861,
+      "deshielded": 19499.2252,
+      "migrated": 3807.8611,
+      "net": {
+       "sprout": 0,
+       "sapling": -831.2487,
+       "orchard": -4882.4974,
+       "ironwood": 6966.607
+      },
+      "netShielding": 1252.8609,
+      "crossings": 5086,
+      "transparentCount": 23136,
+      "transparentVolume": 74196.77,
+      "largest": {
+       "kind": "shield",
+       "amount": 73.3469,
+       "from": "transparent",
+       "to": "sapling"
+      },
+      "pools": {
+       "sprout": 12224,
+       "sapling": 241237.96199999974,
+       "orchard": 208863.24260000078,
+       "ironwood": 4461009.343200002
+      }
+     }
+    }
+   },
+   "hash": "7065466d33d7b33a3f8a2cb70e168b3b7c07ec45acd42bce618408bb371eb1e5",
+   "memo": "FOG1|herald|briefing|3693167|7065466d33d7b33a3f8a2cb70e168b3b7c07ec45acd42bce618408bb371eb1e5",
+   "signer": "2271eae9919cd1a6853510fbd8af450631b4fd04a6a883f64e9e410274c068b9",
+   "sig": "1ab1122b70bda873db153a255b9641fb2b70e63aa5a24ce7ad7ce64351ccecf63faca5028d6d30acf8bca11b7c9d8ba5163bfceb9a6192825d4899685567bd0a",
+   "alg": "ed25519(sha256(canonical(report)))"
+  }
+ ],
+ "history": [
+  {
+   "v": 1,
+   "report": {
+    "agent": "herald",
+    "kind": "briefing",
+    "height": 3678190,
+    "time": 1796860725,
+    "title": "2026-12-09: The fog thinned a little today",
+    "body": "The fog thinned a little today. 20,271 ZEC went in and 22,593 came out, a net loss of 2,322 ZEC. About 4,928,650 ZEC now rests where no one can watch it. 3,825 ZEC left the old Orchard pool for Ironwood. As always: we saw the doors, never the rooms.",
+    "data": {
+     "day": "2026-12-09",
+     "digest": {
+      "day": "2026-12-09",
+      "from": 3677039,
+      "to": 3678190,
+      "blocks": 1152,
+      "shielded": 20270.7487,
+      "deshielded": 22592.9586,
+      "migrated": 3825.2861,
+      "net": {
+       "sprout": 0,
+       "sapling": -1479.5887,
+       "orchard": -4933.8825,
+       "ironwood": 4091.2613
+      },
+      "netShielding": -2322.2099,
+      "crossings": 5073,
+      "transparentCount": 23005,
+      "transparentVolume": 73995.2676,
+      "largest": {
+       "kind": "deshield",
+       "amount": 3411.2655,
+       "from": "ironwood",
+       "to": "transparent"
+      },
+      "pools": {
+       "sprout": 12224,
+       "sapling": 256725.94939999987,
+       "orchard": 273545.0345000003,
+       "ironwood": 4386155.492100003
+      }
+     }
+    }
+   },
+   "hash": "8112b1c875b6bf7c3d919b233c8a331fda2bbe9e2a07ec5eca2dcbc3f29c9c01",
+   "memo": "FOG1|herald|briefing|3678190|8112b1c875b6bf7c3d919b233c8a331fda2bbe9e2a07ec5eca2dcbc3f29c9c01",
+   "signer": "2271eae9919cd1a6853510fbd8af450631b4fd04a6a883f64e9e410274c068b9",
+   "sig": "3c07c5cf1ad4442338a0d03300b402aa5e3c52cc6ed147335142732c2fcb6637df4fdddde4f2cf6e374ad17a81e4ac9acc9d91d6aa5a81eac36a92eadf4e8908",
+   "alg": "ed25519(sha256(canonical(report)))"
+  },
+  {
+   "v": 1,
+   "report": {
+    "agent": "herald",
+    "kind": "briefing",
+    "height": 3679342,
+    "time": 1796947125,
+    "title": "2026-12-10: The fog thinned a little today",
+    "body": "The fog thinned a little today. 20,521 ZEC went in and 26,801 came out, a net loss of 6,279 ZEC. About as busy as yesterday. About 4,922,371 ZEC now rests where no one can watch it. 4,252 ZEC left the old Orchard pool for Ironwood. As always: we saw the doors, never the rooms.",
+    "data": {
+     "day": "2026-12-10",
+     "digest": {
+      "day": "2026-12-10",
+      "from": 3678191,
+      "to": 3679342,
+      "blocks": 1152,
+      "shielded": 20521.2695,
+      "deshielded": 26800.5104,
+      "migrated": 4252.0365,
+      "net": {
+       "sprout": 0,
+       "sapling": -1238.9841,
+       "orchard": -5241.9699,
+       "ironwood": 201.7131
+      },
+      "netShielding": -6279.2409,
+      "crossings": 5243,
+      "transparentCount": 23031,
+      "transparentVolume": 74000.2397,
+      "largest": {
+       "kind": "deshield",
+       "amount": 5206.5221,
+       "from": "ironwood",
+       "to": "transparent"
+      },
+      "pools": {
+       "sprout": 12224,
+       "sapling": 255486.96529999987,
+       "orchard": 268303.0646000008,
+       "ironwood": 4386357.205199993
+      }
+     }
+    }
+   },
+   "hash": "e2f1cdb63da9ff95b032017b67b14e4ad7c9f6a67bea78d4ba86772221c33117",
+   "memo": "FOG1|herald|briefing|3679342|e2f1cdb63da9ff95b032017b67b14e4ad7c9f6a67bea78d4ba86772221c33117",
+   "signer": "2271eae9919cd1a6853510fbd8af450631b4fd04a6a883f64e9e410274c068b9",
+   "sig": "c8d7f32b8d45230e399decd47377b36d7b389f6f282651e3f4e823677186c5a755f36d1f0722673cc01412db87a4f31083d10cb0dd19061ec9c8dd7fa6b58404",
+   "alg": "ed25519(sha256(canonical(report)))"
+  },
+  {
+   "v": 1,
+   "report": {
+    "agent": "herald",
+    "kind": "briefing",
+    "height": 3680494,
+    "time": 1797033525,
+    "title": "2026-12-11: The fog thinned a little today",
+    "body": "The fog thinned a little today. 23,881 ZEC went in and 33,055 came out, a net loss of 9,174 ZEC. About as busy as yesterday. About 4,913,197 ZEC now rests where no one can watch it. 4,269 ZEC left the old Orchard pool for Ironwood. As always: we saw the doors, never the rooms.",
+    "data": {
+     "day": "2026-12-11",
+     "digest": {
+      "day": "2026-12-11",
+      "from": 3679343,
+      "to": 3680494,
+      "blocks": 1152,
+      "shielded": 23880.8822,
+      "deshielded": 33054.6954,
+      "migrated": 4268.6991,
+      "net": {
+       "sprout": 0,
+       "sapling": -1436.5684,
+       "orchard": -5284.208,
+       "ironwood": -2453.0368
+      },
+      "netShielding": -9173.8132,
+      "crossings": 5093,
+      "transparentCount": 23256,
+      "transparentVolume": 74658.065,
+      "largest": {
+       "kind": "deshield",
+       "amount": 6201.3436,
+       "from": "ironwood",
+       "to": "transparent"
+      },
+      "pools": {
+       "sprout": 12224,
+       "sapling": 254050.3968999998,
+       "orchard": 263018.8566000007,
+       "ironwood": 4383904.168399995
+      }
+     }
+    }
+   },
+   "hash": "d1618f0c5125eb517b039c62029c61237dc041383d3218cb88c2a499ef62c51c",
+   "memo": "FOG1|herald|briefing|3680494|d1618f0c5125eb517b039c62029c61237dc041383d3218cb88c2a499ef62c51c",
+   "signer": "2271eae9919cd1a6853510fbd8af450631b4fd04a6a883f64e9e410274c068b9",
+   "sig": "023d26030d8fa62a9a99bc5a345f625c934211e8567028bdc6671db9e4d32a410980648bb5d33865b4f8699d9bf50b600667b70ea2978b20a0140c00ee47c90f",
+   "alg": "ed25519(sha256(canonical(report)))"
+  },
+  {
+   "v": 1,
+   "report": {
+    "agent": "herald",
+    "kind": "briefing",
+    "height": 3681646,
+    "time": 1797119925,
+    "title": "2026-12-12: The fog grew today",
+    "body": "The fog grew today. 31,797 ZEC went in and 22,561 came out, a net gain of 9,236 ZEC. About as busy as yesterday. About 4,922,434 ZEC now rests where no one can watch it. 3,891 ZEC left the old Orchard pool for Ironwood. As always: we saw the doors, never the rooms.",
+    "data": {
+     "day": "2026-12-12",
+     "digest": {
+      "day": "2026-12-12",
+      "from": 3680495,
+      "to": 3681646,
+      "blocks": 1152,
+      "shielded": 31796.9886,
+      "deshielded": 22560.7818,
+      "migrated": 3890.5633,
+      "net": {
+       "sprout": 0,
+       "sapling": -717.2528,
+       "orchard": -4797.3605,
+       "ironwood": 14750.8201
+      },
+      "netShielding": 9236.2068,
+      "crossings": 5129,
+      "transparentCount": 23062,
+      "transparentVolume": 73478.6171,
+      "largest": {
+       "kind": "shield",
+       "amount": 5253.5735,
+       "from": "transparent",
+       "to": "ironwood"
+      },
+      "pools": {
+       "sprout": 12224,
+       "sapling": 253333.14409999963,
+       "orchard": 258221.4961000007,
+       "ironwood": 4398654.988500001
+      }
+     }
+    }
+   },
+   "hash": "d5395107e035c2a9f086a91444d68c01b55c5f3ad9c7e8a7dce0b6b3400f6fb6",
+   "memo": "FOG1|herald|briefing|3681646|d5395107e035c2a9f086a91444d68c01b55c5f3ad9c7e8a7dce0b6b3400f6fb6",
+   "signer": "2271eae9919cd1a6853510fbd8af450631b4fd04a6a883f64e9e410274c068b9",
+   "sig": "d41276a3a4c7177633174c9d37907fcde7763ce573bd0501c1435c930bc31331347af0475f8cce3c4c396bcbfdb7fe01cc44a5d0ccb76a3bfb804df9cb158201",
+   "alg": "ed25519(sha256(canonical(report)))"
+  },
+  {
+   "v": 1,
+   "report": {
+    "agent": "herald",
+    "kind": "briefing",
+    "height": 3682798,
+    "time": 1797206325,
+    "title": "2026-12-13: The fog grew today",
+    "body": "The fog grew today. 38,235 ZEC went in and 37,740 came out, a net gain of 494 ZEC. About as busy as yesterday. About 4,922,928 ZEC now rests where no one can watch it. 4,100 ZEC left the old Orchard pool for Ironwood. As always: we saw the doors, never the rooms.",
+    "data": {
+     "day": "2026-12-13",
+     "digest": {
+      "day": "2026-12-13",
+      "from": 3681647,
+      "to": 3682798,
+      "blocks": 1152,
+      "shielded": 38234.6066,
+      "deshielded": 37740.405,
+      "migrated": 4099.5241,
+      "net": {
+       "sprout": 0,
+       "sapling": -1511.3743,
+       "orchard": -5037.8976,
+       "ironwood": 7043.4735
+      },
+      "netShielding": 494.2016,
+      "crossings": 5050,
+      "transparentCount": 22811,
+      "transparentVolume": 72955.0659,
+      "largest": {
+       "kind": "shield",
+       "amount": 7279.3597,
+       "from": "transparent",
+       "to": "ironwood"
+      },
+      "pools": {
+       "sprout": 12224,
+       "sapling": 251821.7697999995,
+       "orchard": 253183.5985000006,
+       "ironwood": 4405698.462000002
+      }
+     }
+    }
+   },
+   "hash": "14bbabb64de8b10cd93bdfc0a6704f08a5d63012edd36ee11c9a7504fe676f37",
+   "memo": "FOG1|herald|briefing|3682798|14bbabb64de8b10cd93bdfc0a6704f08a5d63012edd36ee11c9a7504fe676f37",
+   "signer": "2271eae9919cd1a6853510fbd8af450631b4fd04a6a883f64e9e410274c068b9",
+   "sig": "60366bef2bbae74ac9e76f3b819363181045408d1309f53ea0d6090cd51db8235f6f916e9b05bd123608e877a5595f8fa0d99e2bceaae66c00d6765b9680b80f",
+   "alg": "ed25519(sha256(canonical(report)))"
+  },
+  {
+   "v": 1,
+   "report": {
+    "agent": "herald",
+    "kind": "briefing",
+    "height": 3683950,
+    "time": 1797292725,
+    "title": "2026-12-14: The fog grew today",
+    "body": "The fog grew today. 34,200 ZEC went in and 34,085 came out, a net gain of 115 ZEC. About as busy as yesterday. About 4,923,043 ZEC now rests where no one can watch it. 4,183 ZEC left the old Orchard pool for Ironwood. As always: we saw the doors, never the rooms.",
+    "data": {
+     "day": "2026-12-14",
+     "digest": {
+      "day": "2026-12-14",
+      "from": 3682799,
+      "to": 3683950,
+      "blocks": 1152,
+      "shielded": 34199.6378,
+      "deshielded": 34084.5385,
+      "migrated": 4183.1398,
+      "net": {
+       "sprout": 0,
+       "sapling": -1325.8568,
+       "orchard": -5281.5996,
+       "ironwood": 6722.5557
+      },
+      "netShielding": 115.0993,
+      "crossings": 5002,
+      "transparentCount": 22962,
+      "transparentVolume": 73649.6912,
+      "largest": {
+       "kind": "shield",
+       "amount": 6985.3042,
+       "from": "transparent",
+       "to": "ironwood"
+      },
+      "pools": {
+       "sprout": 12224,
+       "sapling": 250495.91299999956,
+       "orchard": 247901.9989000008,
+       "ironwood": 4412421.017699997
+      }
+     }
+    }
+   },
+   "hash": "697a34805159389c064a58a8698e70c6a954bb76cc5842153a71346952862173",
+   "memo": "FOG1|herald|briefing|3683950|697a34805159389c064a58a8698e70c6a954bb76cc5842153a71346952862173",
+   "signer": "2271eae9919cd1a6853510fbd8af450631b4fd04a6a883f64e9e410274c068b9",
+   "sig": "737820147a4cf076ce3c2a88b8792ea95c5c0b7b7c4eaa81d8d81f367b981632985c912dc384cf304671ad769016fba40d8fe159337a5633e69c581cc4562701",
+   "alg": "ed25519(sha256(canonical(report)))"
+  },
+  {
+   "v": 1,
+   "report": {
+    "agent": "herald",
+    "kind": "briefing",
+    "height": 3685102,
+    "time": 1797379125,
+    "title": "2026-12-15: The fog grew today",
+    "body": "The fog grew today. 32,436 ZEC went in and 31,164 came out, a net gain of 1,271 ZEC. About as busy as yesterday. About 4,924,314 ZEC now rests where no one can watch it. 3,937 ZEC left the old Orchard pool for Ironwood. As always: we saw the doors, never the rooms.",
+    "data": {
+     "day": "2026-12-15",
+     "digest": {
+      "day": "2026-12-15",
+      "from": 3683951,
+      "to": 3685102,
+      "blocks": 1152,
+      "shielded": 32435.5696,
+      "deshielded": 31164.2662,
+      "migrated": 3937.4124,
+      "net": {
+       "sprout": 0,
+       "sapling": -779.7684,
+       "orchard": -5091.1631,
+       "ironwood": 7142.2349
+      },
+      "netShielding": 1271.3034,
+      "crossings": 5035,
+      "transparentCount": 23136,
+      "transparentVolume": 74825.0768,
+      "largest": {
+       "kind": "shield",
+       "amount": 7622.6825,
+       "from": "transparent",
+       "to": "ironwood"
+      },
+      "pools": {
+       "sprout": 12224,
+       "sapling": 249716.14459999936,
+       "orchard": 242810.83580000096,
+       "ironwood": 4419563.252600006
+      }
+     }
+    }
+   },
+   "hash": "25dd80f08f9c8498a38dc06bd74429beff3c1a63b2a5be5454529b74fc44e97a",
+   "memo": "FOG1|herald|briefing|3685102|25dd80f08f9c8498a38dc06bd74429beff3c1a63b2a5be5454529b74fc44e97a",
+   "signer": "2271eae9919cd1a6853510fbd8af450631b4fd04a6a883f64e9e410274c068b9",
+   "sig": "be153094b935187c3fe4910b8dbfef8dfd069f91253c6de6e108934e7321b5fc31561f9b515adb007ba6246ac6ec5a773f37010174528696dbded2bc9abfbb0b",
+   "alg": "ed25519(sha256(canonical(report)))"
+  },
+  {
+   "v": 1,
+   "report": {
+    "agent": "herald",
+    "kind": "briefing",
+    "height": 3686254,
+    "time": 1797465525,
+    "title": "2026-12-16: The fog thinned a little today",
+    "body": "The fog thinned a little today. 21,447 ZEC went in and 30,846 came out, a net loss of 9,399 ZEC. About as busy as yesterday. About 4,914,915 ZEC now rests where no one can watch it. 3,885 ZEC left the old Orchard pool for Ironwood. As always: we saw the doors, never the rooms.",
+    "data": {
+     "day": "2026-12-16",
+     "digest": {
+      "day": "2026-12-16",
+      "from": 3685103,
+      "to": 3686254,
+      "blocks": 1152,
+      "shielded": 21446.9119,
+      "deshielded": 30846.3262,
+      "migrated": 3885.1249,
+      "net": {
+       "sprout": 0,
+       "sapling": -1314.8175,
+       "orchard": -4753.2925,
+       "ironwood": -3331.3043
+      },
+      "netShielding": -9399.4143,
+      "crossings": 5117,
+      "transparentCount": 22975,
+      "transparentVolume": 73592.6953,
+      "largest": {
+       "kind": "deshield",
+       "amount": 5931.4791,
+       "from": "ironwood",
+       "to": "transparent"
+      },
+      "pools": {
+       "sprout": 12224,
+       "sapling": 248401.3270999996,
+       "orchard": 238057.5433000008,
+       "ironwood": 4416231.948300023
+      }
+     }
+    }
+   },
+   "hash": "a323a95e59b403416c2bccc3496a3a463577f3a94189018b7a9c64b1fac12f1a",
+   "memo": "FOG1|herald|briefing|3686254|a323a95e59b403416c2bccc3496a3a463577f3a94189018b7a9c64b1fac12f1a",
+   "signer": "2271eae9919cd1a6853510fbd8af450631b4fd04a6a883f64e9e410274c068b9",
+   "sig": "b485a9ad8a970b95af47e02057a6906facb4d7fdbedd2f45d2985f0e5cce99c8ce01bf1a13a232697c5367770a1aa0fb470db452774ca99ced6574277844fe03",
+   "alg": "ed25519(sha256(canonical(report)))"
+  },
+  {
+   "v": 1,
+   "report": {
+    "agent": "herald",
+    "kind": "briefing",
+    "height": 3687406,
+    "time": 1797551925,
+    "title": "2026-12-17: The fog thinned a little today",
+    "body": "The fog thinned a little today. 21,397 ZEC went in and 27,206 came out, a net loss of 5,808 ZEC. About as busy as yesterday. About 4,909,107 ZEC now rests where no one can watch it. 4,092 ZEC left the old Orchard pool for Ironwood. As always: we saw the doors, never the rooms.",
+    "data": {
+     "day": "2026-12-17",
+     "digest": {
+      "day": "2026-12-17",
+      "from": 3686255,
+      "to": 3687406,
+      "blocks": 1152,
+      "shielded": 21397.4717,
+      "deshielded": 27205.6262,
+      "migrated": 4091.9702,
+      "net": {
+       "sprout": 0,
+       "sapling": -1208.4027,
+       "orchard": -5071.5031,
+       "ironwood": 471.7513
+      },
+      "netShielding": -5808.1545,
+      "crossings": 5143,
+      "transparentCount": 22850,
+      "transparentVolume": 73905.8688,
+      "largest": {
+       "kind": "deshield",
+       "amount": 5469.6441,
+       "from": "ironwood",
+       "to": "transparent"
+      },
+      "pools": {
+       "sprout": 12224,
+       "sapling": 247192.92439999973,
+       "orchard": 232986.04020000066,
+       "ironwood": 4416703.69960003
+      }
+     }
+    }
+   },
+   "hash": "3cbbad5f0153494d24f074c4981a5dcce06b470262d67c1973071e649ff9dccd",
+   "memo": "FOG1|herald|briefing|3687406|3cbbad5f0153494d24f074c4981a5dcce06b470262d67c1973071e649ff9dccd",
+   "signer": "2271eae9919cd1a6853510fbd8af450631b4fd04a6a883f64e9e410274c068b9",
+   "sig": "6b1ba7478b93965409a13de72cf2d538191fc3becaa36339c3a3aa0726df6881feacbfc914ff1590e4b1c92f73925480e4297d128f888494f5a5bdd1d8483e0c",
+   "alg": "ed25519(sha256(canonical(report)))"
+  },
+  {
+   "v": 1,
+   "report": {
+    "agent": "herald",
+    "kind": "briefing",
+    "height": 3688558,
+    "time": 1797638325,
+    "title": "2026-12-18: The fog thinned a little today",
+    "body": "The fog thinned a little today. 20,520 ZEC went in and 24,305 came out, a net loss of 3,784 ZEC. About as busy as yesterday. About 4,905,322 ZEC now rests where no one can watch it. 3,885 ZEC left the old Orchard pool for Ironwood. As always: we saw the doors, never the rooms.",
+    "data": {
+     "day": "2026-12-18",
+     "digest": {
+      "day": "2026-12-18",
+      "from": 3687407,
+      "to": 3688558,
+      "blocks": 1152,
+      "shielded": 20520.4578,
+      "deshielded": 24304.7512,
+      "migrated": 3884.7332,
+      "net": {
+       "sprout": 0,
+       "sapling": -1885.463,
+       "orchard": -4753.4164,
+       "ironwood": 2854.586
+      },
+      "netShielding": -3784.2934,
+      "crossings": 5125,
+      "transparentCount": 22964,
+      "transparentVolume": 73601.6184,
+      "largest": {
+       "kind": "deshield",
+       "amount": 4918.0455,
+       "from": "ironwood",
+       "to": "transparent"
+      },
+      "pools": {
+       "sprout": 12224,
+       "sapling": 245307.4613999997,
+       "orchard": 228232.6238000008,
+       "ironwood": 4419558.285600036
+      }
+     }
+    }
+   },
+   "hash": "3dc528cd04ac47e1b957d548d633675a1e83182c2224e97cd581cbdfae049f90",
+   "memo": "FOG1|herald|briefing|3688558|3dc528cd04ac47e1b957d548d633675a1e83182c2224e97cd581cbdfae049f90",
+   "signer": "2271eae9919cd1a6853510fbd8af450631b4fd04a6a883f64e9e410274c068b9",
+   "sig": "7ecdcc9359828a136fa01d96d42b16c7effd255011f6c8488af10bc376d6916558f1bcfd46b9ce8e6b411dbdceaef860b159031cc7ab473b552723d8d651b00e",
+   "alg": "ed25519(sha256(canonical(report)))"
+  },
+  {
+   "v": 1,
+   "report": {
+    "agent": "herald",
+    "kind": "briefing",
+    "height": 3689710,
+    "time": 1797724725,
+    "title": "2026-12-19: The fog thinned a little today",
+    "body": "The fog thinned a little today. 20,861 ZEC went in and 26,239 came out, a net loss of 5,378 ZEC. About as busy as yesterday. About 4,899,944 ZEC now rests where no one can watch it. 3,856 ZEC left the old Orchard pool for Ironwood. As always: we saw the doors, never the rooms.",
+    "data": {
+     "day": "2026-12-19",
+     "digest": {
+      "day": "2026-12-19",
+      "from": 3688559,
+      "to": 3689710,
+      "blocks": 1152,
+      "shielded": 20860.8012,
+      "deshielded": 26238.8316,
+      "migrated": 3856.0894,
+      "net": {
+       "sprout": 0,
+       "sapling": -1028.8497,
+       "orchard": -4782.7904,
+       "ironwood": 433.6097
+      },
+      "netShielding": -5378.0304,
+      "crossings": 5234,
+      "transparentCount": 23101,
+      "transparentVolume": 74071.7428,
+      "largest": {
+       "kind": "deshield",
+       "amount": 6148.9412,
+       "from": "ironwood",
+       "to": "transparent"
+      },
+      "pools": {
+       "sprout": 12224,
+       "sapling": 244278.61169999992,
+       "orchard": 223449.8334000008,
+       "ironwood": 4419991.89530003
+      }
+     }
+    }
+   },
+   "hash": "f64919af950f0a8ce0c0e9f573e107d77d24b887daef3b4e20cb1cb6bd0781cb",
+   "memo": "FOG1|herald|briefing|3689710|f64919af950f0a8ce0c0e9f573e107d77d24b887daef3b4e20cb1cb6bd0781cb",
+   "signer": "2271eae9919cd1a6853510fbd8af450631b4fd04a6a883f64e9e410274c068b9",
+   "sig": "918dfd13bf337c6d0c26a471aa83e58310983d025cb2420ab93d7569a308337cb5151d09dc97fdd7c794433d87d191dd2cb261cafbfce714a4345d68873e7809",
+   "alg": "ed25519(sha256(canonical(report)))"
+  },
+  {
+   "v": 1,
+   "report": {
+    "agent": "herald",
+    "kind": "briefing",
+    "height": 3690862,
+    "time": 1797811125,
+    "title": "2026-12-20: The fog grew today",
+    "body": "The fog grew today. 40,183 ZEC went in and 19,509 came out, a net gain of 20,674 ZEC. About as busy as yesterday. About 4,920,618 ZEC now rests where no one can watch it. 4,077 ZEC left the old Orchard pool for Ironwood. As always: we saw the doors, never the rooms.",
+    "data": {
+     "day": "2026-12-20",
+     "digest": {
+      "day": "2026-12-20",
+      "from": 3689711,
+      "to": 3690862,
+      "blocks": 1152,
+      "shielded": 40182.727,
+      "deshielded": 19508.6282,
+      "migrated": 4076.6249,
+      "net": {
+       "sprout": 0,
+       "sapling": -1100.9085,
+       "orchard": -5044.3265,
+       "ironwood": 26819.3338
+      },
+      "netShielding": 20674.0988,
+      "crossings": 5188,
+      "transparentCount": 22979,
+      "transparentVolume": 73749.7101,
+      "largest": {
+       "kind": "shield",
+       "amount": 7639.1265,
+       "from": "transparent",
+       "to": "ironwood"
+      },
+      "pools": {
+       "sprout": 12224,
+       "sapling": 243177.70319999979,
+       "orchard": 218405.50690000076,
+       "ironwood": 4446811.229100014
+      }
+     }
+    }
+   },
+   "hash": "85990f0ae37cee6a58bec6a8d58683ca879f186a324fe546ffc6dcb01deca64e",
+   "memo": "FOG1|herald|briefing|3690862|85990f0ae37cee6a58bec6a8d58683ca879f186a324fe546ffc6dcb01deca64e",
+   "signer": "2271eae9919cd1a6853510fbd8af450631b4fd04a6a883f64e9e410274c068b9",
+   "sig": "37e69297d3a2d555fe6670d8f896f3c0f21055f095199b996e6d0467e74f3facafda1884296ebf468037a7720a0dd5dc8d40bed8b2e744bd1303069e690da608",
+   "alg": "ed25519(sha256(canonical(report)))"
+  },
+  {
+   "v": 1,
+   "report": {
+    "agent": "herald",
+    "kind": "briefing",
+    "height": 3692014,
+    "time": 1797897525,
+    "title": "2026-12-21: The fog grew today",
+    "body": "The fog grew today. 27,264 ZEC went in and 25,801 came out, a net gain of 1,463 ZEC. About as busy as yesterday. About 4,922,082 ZEC now rests where no one can watch it. 3,747 ZEC left the old Orchard pool for Ironwood. As always: we saw the doors, never the rooms.",
+    "data": {
+     "day": "2026-12-21",
+     "digest": {
+      "day": "2026-12-21",
+      "from": 3690863,
+      "to": 3692014,
+      "blocks": 1152,
+      "shielded": 27264.2139,
+      "deshielded": 25800.9662,
+      "migrated": 3746.6955,
+      "net": {
+       "sprout": 0,
+       "sapling": -1108.4925,
+       "orchard": -4659.7669,
+       "ironwood": 7231.5071
+      },
+      "netShielding": 1463.2477,
+      "crossings": 5101,
+      "transparentCount": 23027,
+      "transparentVolume": 74051.8677,
+      "largest": {
+       "kind": "shield",
+       "amount": 7059.8242,
+       "from": "transparent",
+       "to": "ironwood"
+      },
+      "pools": {
+       "sprout": 12224,
+       "sapling": 242069.21070000008,
+       "orchard": 213745.74000000072,
+       "ironwood": 4454042.736200006
+      }
+     }
+    }
+   },
+   "hash": "246b4fb2628bb54e6ca512d193a169f3ea72bd87c12d0a1c4ef13577b67f3ba6",
+   "memo": "FOG1|herald|briefing|3692014|246b4fb2628bb54e6ca512d193a169f3ea72bd87c12d0a1c4ef13577b67f3ba6",
+   "signer": "2271eae9919cd1a6853510fbd8af450631b4fd04a6a883f64e9e410274c068b9",
+   "sig": "565b06c661ef3af06a8405c197cbd5ac688cddb8d6240cfa3be9db36a8351d93da900d3588925b742e063a44edad72691a4540c40a5675a006cf11d11aed6f05",
+   "alg": "ed25519(sha256(canonical(report)))"
+  },
+  {
+   "v": 1,
+   "report": {
+    "agent": "herald",
+    "kind": "briefing",
+    "height": 3693166,
+    "time": 1797983925,
+    "title": "2026-12-22: The fog grew today",
+    "body": "The fog grew today. 20,752 ZEC went in and 19,499 came out, a net gain of 1,253 ZEC. About as busy as yesterday. About 4,923,335 ZEC now rests where no one can watch it. 3,808 ZEC left the old Orchard pool for Ironwood. As always: we saw the doors, never the rooms.",
+    "data": {
+     "day": "2026-12-22",
+     "digest": {
+      "day": "2026-12-22",
+      "from": 3692015,
+      "to": 3693166,
+      "blocks": 1152,
+      "shielded": 20752.0861,
+      "deshielded": 19499.2252,
+      "migrated": 3807.8611,
+      "net": {
+       "sprout": 0,
+       "sapling": -831.2487,
+       "orchard": -4882.4974,
+       "ironwood": 6966.607
+      },
+      "netShielding": 1252.8609,
+      "crossings": 5086,
+      "transparentCount": 23136,
+      "transparentVolume": 74196.77,
+      "largest": {
+       "kind": "shield",
+       "amount": 73.3469,
+       "from": "transparent",
+       "to": "sapling"
+      },
+      "pools": {
+       "sprout": 12224,
+       "sapling": 241237.96199999974,
+       "orchard": 208863.24260000078,
+       "ironwood": 4461009.343200002
+      }
+     }
+    }
+   },
+   "hash": "f90688862d8308546f4020cec52848a146c05339967e55fd4f032f91736666c5",
+   "memo": "FOG1|herald|briefing|3693166|f90688862d8308546f4020cec52848a146c05339967e55fd4f032f91736666c5",
+   "signer": "2271eae9919cd1a6853510fbd8af450631b4fd04a6a883f64e9e410274c068b9",
+   "sig": "3a99149dff17615ac87ed3bb18d351d86bd69a29421a4954a703bb789bd423c88499de09a0783f6a0cc14de98a0b88b5c298af0b52b755ba375df8ded2384f0f",
+   "alg": "ed25519(sha256(canonical(report)))"
+  }
+ ],
+ "portraits": [
+  {
+   "day": "2026-12-09",
+   "number": 1,
+   "hash": "990a206469ada9e74801f109640612633ab433539b555d5636fb00e83d0566ae",
+   "traits": {
+    "tide": "thinning",
+    "trails": 98,
+    "whale": true,
+    "fogRadius": 381.4
+   },
+   "net": -2322.2099,
+   "shielded": 20270.7487,
+   "deshielded": 22592.9586,
+   "crossings": 5073
+  },
+  {
+   "day": "2026-12-10",
+   "number": 2,
+   "hash": "9f60349a67cd02439373e658f3b37990aa9d26035f644b9474e775703b1a5cfd",
+   "traits": {
+    "tide": "thinning",
+    "trails": 102,
+    "whale": true,
+    "fogRadius": 381.3
+   },
+   "net": -6279.2409,
+   "shielded": 20521.2695,
+   "deshielded": 26800.5104,
+   "crossings": 5243
+  },
+  {
+   "day": "2026-12-11",
+   "number": 3,
+   "hash": "630f8ec42a77afd68ae9e6404a5ea8340e8df5540d123baa2c34e3b077aed268",
+   "traits": {
+    "tide": "thinning",
+    "trails": 110,
+    "whale": true,
+    "fogRadius": 381.2
+   },
+   "net": -9173.8132,
+   "shielded": 23880.8822,
+   "deshielded": 33054.6954,
+   "crossings": 5093
+  },
+  {
+   "day": "2026-12-12",
+   "number": 4,
+   "hash": "06a25c4b9ba784308cba13e6a48e37367d78d7bf55314524450cc720d7f012db",
+   "traits": {
+    "tide": "swelling",
+    "trails": 108,
+    "whale": true,
+    "fogRadius": 381.3
+   },
+   "net": 9236.2068,
+   "shielded": 31796.9886,
+   "deshielded": 22560.7818,
+   "crossings": 5129
+  },
+  {
+   "day": "2026-12-13",
+   "number": 5,
+   "hash": "cb6fdb9a1c58999e4812e62320badae372fddc261308d91f5bdfc3c488a4ad5e",
+   "traits": {
+    "tide": "still",
+    "trails": 125,
+    "whale": true,
+    "fogRadius": 381.3
+   },
+   "net": 494.2016,
+   "shielded": 38234.6066,
+   "deshielded": 37740.405,
+   "crossings": 5050
+  },
+  {
+   "day": "2026-12-14",
+   "number": 6,
+   "hash": "b4358cbb9940e57b967b706f63cb29f4c725dce88534160b72823ddfa2e14bbe",
+   "traits": {
+    "tide": "still",
+    "trails": 120,
+    "whale": true,
+    "fogRadius": 381.3
+   },
+   "net": 115.0993,
+   "shielded": 34199.6378,
+   "deshielded": 34084.5385,
+   "crossings": 5002
+  },
+  {
+   "day": "2026-12-15",
+   "number": 7,
+   "hash": "1934c5adfb1dff4dbf834a4a7dc55c784075cf8ea0cb1695353991b208d15af7",
+   "traits": {
+    "tide": "swelling",
+    "trails": 115,
+    "whale": true,
+    "fogRadius": 381.3
+   },
+   "net": 1271.3034,
+   "shielded": 32435.5696,
+   "deshielded": 31164.2662,
+   "crossings": 5035
+  },
+  {
+   "day": "2026-12-16",
+   "number": 8,
+   "hash": "7dc0d0dd87b5337e42169a47f3c7a0550f7856c8313d3ec70ed38bfbf40e9c34",
+   "traits": {
+    "tide": "thinning",
+    "trails": 106,
+    "whale": true,
+    "fogRadius": 381.2
+   },
+   "net": -9399.4143,
+   "shielded": 21446.9119,
+   "deshielded": 30846.3262,
+   "crossings": 5117
+  },
+  {
+   "day": "2026-12-17",
+   "number": 9,
+   "hash": "d965ebb9f0227e9afbaf9cb680c808e8dfba564ee480ff24c947853f320650c7",
+   "traits": {
+    "tide": "thinning",
+    "trails": 103,
+    "whale": true,
+    "fogRadius": 381.1
+   },
+   "net": -5808.1545,
+   "shielded": 21397.4717,
+   "deshielded": 27205.6262,
+   "crossings": 5143
+  },
+  {
+   "day": "2026-12-18",
+   "number": 10,
+   "hash": "44feaa06595deb5d546d795aff9bd9a10e4de488531c8fa3fcae02041fd01d05",
+   "traits": {
+    "tide": "thinning",
+    "trails": 100,
+    "whale": true,
+    "fogRadius": 381.1
+   },
+   "net": -3784.2934,
+   "shielded": 20520.4578,
+   "deshielded": 24304.7512,
+   "crossings": 5125
+  },
+  {
+   "day": "2026-12-19",
+   "number": 11,
+   "hash": "24a2b0bb261f40b19ac233736db0df2f14c991b6d549039ee59fa6f453b2a4a4",
+   "traits": {
+    "tide": "thinning",
+    "trails": 101,
+    "whale": true,
+    "fogRadius": 381
+   },
+   "net": -5378.0304,
+   "shielded": 20860.8012,
+   "deshielded": 26238.8316,
+   "crossings": 5234
+  },
+  {
+   "day": "2026-12-20",
+   "number": 12,
+   "hash": "db497d38f4f00b1e05cd5c83291c9424c6c98b242268f36a673a7be274836bfb",
+   "traits": {
+    "tide": "swelling",
+    "trails": 111,
+    "whale": true,
+    "fogRadius": 381.3
+   },
+   "net": 20674.0988,
+   "shielded": 40182.727,
+   "deshielded": 19508.6282,
+   "crossings": 5188
+  },
+  {
+   "day": "2026-12-21",
+   "number": 13,
+   "hash": "1429dd4c944e3eea1240bd35bcc4ab8e60453e2978822dbd8dddaee35b6a10f4",
+   "traits": {
+    "tide": "swelling",
+    "trails": 107,
+    "whale": true,
+    "fogRadius": 381.3
+   },
+   "net": 1463.2477,
+   "shielded": 27264.2139,
+   "deshielded": 25800.9662,
+   "crossings": 5101
+  },
+  {
+   "day": "2026-12-22",
+   "number": 14,
+   "hash": "67f92c269d07c881bec94300f94285638f44ce667d47cff44b9ed49a73717eb2",
+   "traits": {
+    "tide": "swelling",
+    "trails": 95,
+    "whale": false,
+    "fogRadius": 381.3
+   },
+   "net": 1252.8609,
+   "shielded": 20752.0861,
+   "deshielded": 19499.2252,
+   "crossings": 5086
+  }
+ ],
+ "series": [
+  {
+   "day": "2026-12-09",
+   "sprout": 12224,
+   "sapling": 256726,
+   "orchard": 273545,
+   "ironwood": 4386155,
+   "in": 20271,
+   "out": 22593,
+   "migrated": 3825
+  },
+  {
+   "day": "2026-12-10",
+   "sprout": 12224,
+   "sapling": 255487,
+   "orchard": 268303,
+   "ironwood": 4386357,
+   "in": 20521,
+   "out": 26801,
+   "migrated": 4252
+  },
+  {
+   "day": "2026-12-11",
+   "sprout": 12224,
+   "sapling": 254050,
+   "orchard": 263019,
+   "ironwood": 4383904,
+   "in": 23881,
+   "out": 33055,
+   "migrated": 4269
+  },
+  {
+   "day": "2026-12-12",
+   "sprout": 12224,
+   "sapling": 253333,
+   "orchard": 258221,
+   "ironwood": 4398655,
+   "in": 31797,
+   "out": 22561,
+   "migrated": 3891
+  },
+  {
+   "day": "2026-12-13",
+   "sprout": 12224,
+   "sapling": 251822,
+   "orchard": 253184,
+   "ironwood": 4405698,
+   "in": 38235,
+   "out": 37740,
+   "migrated": 4100
+  },
+  {
+   "day": "2026-12-14",
+   "sprout": 12224,
+   "sapling": 250496,
+   "orchard": 247902,
+   "ironwood": 4412421,
+   "in": 34200,
+   "out": 34085,
+   "migrated": 4183
+  },
+  {
+   "day": "2026-12-15",
+   "sprout": 12224,
+   "sapling": 249716,
+   "orchard": 242811,
+   "ironwood": 4419563,
+   "in": 32436,
+   "out": 31164,
+   "migrated": 3937
+  },
+  {
+   "day": "2026-12-16",
+   "sprout": 12224,
+   "sapling": 248401,
+   "orchard": 238058,
+   "ironwood": 4416232,
+   "in": 21447,
+   "out": 30846,
+   "migrated": 3885
+  },
+  {
+   "day": "2026-12-17",
+   "sprout": 12224,
+   "sapling": 247193,
+   "orchard": 232986,
+   "ironwood": 4416704,
+   "in": 21397,
+   "out": 27206,
+   "migrated": 4092
+  },
+  {
+   "day": "2026-12-18",
+   "sprout": 12224,
+   "sapling": 245307,
+   "orchard": 228233,
+   "ironwood": 4419558,
+   "in": 20520,
+   "out": 24305,
+   "migrated": 3885
+  },
+  {
+   "day": "2026-12-19",
+   "sprout": 12224,
+   "sapling": 244279,
+   "orchard": 223450,
+   "ironwood": 4419992,
+   "in": 20861,
+   "out": 26239,
+   "migrated": 3856
+  },
+  {
+   "day": "2026-12-20",
+   "sprout": 12224,
+   "sapling": 243178,
+   "orchard": 218406,
+   "ironwood": 4446811,
+   "in": 40183,
+   "out": 19509,
+   "migrated": 4077
+  },
+  {
+   "day": "2026-12-21",
+   "sprout": 12224,
+   "sapling": 242069,
+   "orchard": 213746,
+   "ironwood": 4454043,
+   "in": 27264,
+   "out": 25801,
+   "migrated": 3747
+  },
+  {
+   "day": "2026-12-22",
+   "sprout": 12224,
+   "sapling": 241238,
+   "orchard": 208863,
+   "ironwood": 4461009,
+   "in": 20752,
+   "out": 19499,
+   "migrated": 3808
+  }
+ ]
+}

@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>THE FOG</title>
+<meta name="claude:search" content="THE FOG is a cinematic website for a Zcash map with a blind spot: a scroll-driven film shows coins diving into the shielded pool, then a live 3D fog map, four AI agents with log streams, a daily briefing anchored on Solana, charts, generative fog portraits and $FOG tokenomics. Dark ink, silver mist and one coral signal light. Like a privacy-themed blockchain explorer crossed with a film site.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="The only blockchain map with a blind spot. Watch Zcash coins vanish into the shielded pool and come back out, but never see what happens inside.">
+<meta name="theme-color" content="#07080a">
+<link rel="artifact-thumbnail" href="media/thumb.jpg">
+<link rel="icon" href="media/mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Manrope:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/fog.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<a class="skip" href="#map">Skip the film</a>
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"><i></i><b></b></div>
+
+<header class="top">
+  <a class="brand" href="#top" aria-label="THE FOG, back to top">
+    <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><use href="#mark"/></svg>
+    <span>THE FOG</span>
+  </a>
+  <nav class="nav scroll" aria-label="Sections">
+    <a href="#map">Map</a><a href="#agents">Agents</a><a href="#ledger">Ledger</a><a href="#observatory">Observatory</a><a href="#portraits">Portraits</a><a href="#token">$FOG</a><a href="#pledge">Pledge</a>
+  </nav>
+  <div class="tools">
+    <span class="srcbadge" id="srcbadge" title="Where the numbers come from">Simulated</span>
+    <button class="iconbtn" id="sound" aria-pressed="false" aria-label="Ambient sound off"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w" d="M16 9c1.2 1.6 1.2 4.4 0 6M18.5 6.5c2.6 3 2.6 8 0 11"/></svg></button>
+  </div>
+</header>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="mark" viewBox="0 0 64 64">
+      <circle cx="32" cy="32" r="29" fill="none" stroke="currentColor" stroke-width="2"/>
+      <clipPath id="mk"><circle cx="32" cy="32" r="26"/></clipPath>
+      <g clip-path="url(#mk)" stroke="currentColor" stroke-linecap="round">
+        <path d="M2 27h60" stroke-width="3" opacity=".9"/><path d="M8 33h50" stroke-width="3" opacity=".7"/><path d="M2 39h56" stroke-width="3" opacity=".5"/><path d="M12 45h44" stroke-width="3" opacity=".32"/><path d="M4 51h56" stroke-width="3" opacity=".18"/>
+      </g>
+      <circle cx="32" cy="18" r="3.4" fill="#ff5b36"/>
+    </symbol>
+  </defs>
+</svg>
+
+<main id="top">
+
+<!-- ============ THE FILM ============ -->
+<section class="film" id="film" aria-label="The film: what happens at the edge of the fog">
+  <div class="stage">
+    <video id="filmv" muted playsinline preload="auto" poster="media/poster-land.jpg" aria-hidden="true">
+      <source src="media/film-land.mp4" type="video/mp4" media="(min-aspect-ratio: 1/1)">
+      <source src="media/film-port.mp4" type="video/mp4">
+    </video>
+    <div class="veil"></div>
+    <div class="hud" aria-hidden="true"><span id="tc">00:00</span><span class="bar"><i id="tcbar"></i></span><span id="chap">Glass</span></div>
+    <div class="caps">
+      <div class="cap c-title" data-in="0" data-out=".09">
+        <h1 class="title"><span>THE</span> <span>FOG</span></h1>
+        <p class="lede">The only blockchain map with a blind spot.</p>
+        <p class="hint"><span class="mouse"></span>Scroll to enter</p>
+      </div>
+      <div class="cap left" data-in=".10" data-out=".21">
+        <h2>Every payment you've ever made, visible forever.</h2>
+        <p>Most blockchains are made of glass. Who paid whom, how much, and when. Anyone can look, for as long as the chain exists.</p>
+      </div>
+      <div class="cap right" data-in=".23" data-out=".34">
+        <h2>One coin stops at the edge.</h2>
+        <p>Ahead lies the shielded pool: about five million ZEC, and nothing you can see.</p>
+      </div>
+      <div class="cap left" data-in=".36" data-out=".46">
+        <h2>It goes in. The trail goes dark.</h2>
+        <p>The coin's path, its owner, its amount: gone from view. The network still knows the rules were kept.</p>
+      </div>
+      <div class="cap center" data-in=".47" data-out=".56">
+        <h2>Inside, a proof says one word: <em>valid.</em></h2>
+        <p>A zero-knowledge proof is a sealed envelope that shows the maths adds up, without showing who, to whom, or how much.</p>
+      </div>
+      <div class="cap right" data-in=".58" data-out=".72">
+        <h2>Coins come back out. Which one was yours?</h2>
+        <p>No one can tell. That is the whole point.</p>
+      </div>
+      <div class="cap left" data-in=".76" data-out=".9">
+        <h2>This is Zcash.</h2>
+        <p>Most of it out in the open. At its heart, a fog of <strong id="capShielded">4.9 million</strong> ZEC.</p>
+      </div>
+      <div class="cap center c-end" data-in=".92" data-out="1.01">
+        <h2 class="big">Map the fog.<br><em>Never look inside.</em></h2>
+        <a class="btn" href="#map">Open the map</a>
+      </div>
+    </div>
+    <button class="trailerbtn" id="trailerbtn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Watch the trailer</button>
+  </div>
+</section>
+
+<!-- Reduced motion / no-video version of the film -->
+<section class="stills" id="stills" aria-label="The story in stills">
+  <figure><img src="media/still-1.jpg" alt="A world of glass blocks and visible payment lines" loading="lazy"><figcaption><b>Every payment you've ever made, visible forever.</b> Most blockchains are made of glass.</figcaption></figure>
+  <figure><img src="media/still-2.jpg" alt="A glowing coin pauses at the edge of a wall of fog" loading="lazy"><figcaption><b>One coin stops at the edge.</b> Ahead lies the shielded pool.</figcaption></figure>
+  <figure><img src="media/still-3.jpg" alt="Inside the dark, a ring-shaped seal of light" loading="lazy"><figcaption><b>Inside, a proof says one word: valid.</b> Nothing else is revealed.</figcaption></figure>
+  <figure><img src="media/still-4.jpg" alt="Identical coins leave the fog in every direction" loading="lazy"><figcaption><b>Coins come back out.</b> Which one was yours? No one can tell.</figcaption></figure>
+  <figure><img src="media/still-5.jpg" alt="The whole map: a fog galaxy surrounded by a visible network" loading="lazy"><figcaption><b>Map the fog. Never look inside.</b></figcaption></figure>
+</section>
+
+<!-- ============ LIVE MAP ============ -->
+<section class="band mapband" id="map" aria-labelledby="map-h">
+  <div class="maphead">
+    <div>
+      <h2 id="map-h">The fog, right now.</h2>
+      <p class="sub">Every dot outside is a visible payment. Every trail that reaches the fog is a coin being shielded. Inside, we draw nothing, because there is nothing we can see.</p>
+    </div>
+    <div class="tip-src" id="mapsrc">Simulated replay at 15× speed, seeded from the real 17 Dec 2026 pool sizes</div>
+  </div>
+  <div class="mapwrap">
+    <canvas id="mapc" aria-label="Interactive 3D map of Zcash: a fog of shielded pools surrounded by transparent payments"></canvas>
+    <img class="mapfallback" id="mapfallback" src="media/still-5.jpg" alt="The fog map: a nebula of shielded value surrounded by visible payments">
+    <div class="hovertip" id="hovertip" role="status"></div>
+    <div class="maphelp">Drag to orbit · scroll or pinch to zoom · hover a dot · pick a pool</div>
+    <aside class="pools" id="pools" aria-label="Shielded pools"></aside>
+    <aside class="turnstile" aria-label="Turnstile feed">
+      <h3>At the turnstile</h3>
+      <ol id="feed" aria-live="off"></ol>
+    </aside>
+  </div>
+  <div class="poolcard" id="poolcard" hidden></div>
+  <div class="ticker">
+    <div><span>Shielded now</span><strong id="tShield">—</strong></div>
+    <div><span>Share of supply</span><strong id="tShare">—</strong></div>
+    <div><span>Block</span><strong id="tHeight">—</strong></div>
+    <div><span>In / out, last 100 blocks</span><strong id="tFlow">—</strong></div>
+  </div>
+</section>
+
+<!-- ============ AGENTS ============ -->
+<section class="band" id="agents" aria-labelledby="ag-h">
+  <div class="wrap">
+    <h2 id="ag-h" class="sec">Four watchers. None of them can see inside.</h2>
+    <p class="intro">Each agent reads the same public numbers, writes in its own voice, and signs every report with its own key. Every report is fingerprinted and written to Solana, so no one, including us, can quietly edit what they said.</p>
+    <div class="agents" id="agentgrid"></div>
+  </div>
+</section>
+
+<!-- ============ BRIEFING + LEDGER ============ -->
+<section class="band briefing" id="ledger" aria-labelledby="br-h">
+  <div class="wrap two">
+    <article class="herald">
+      <p class="kicker">The Herald's briefing · <span id="brDay"></span></p>
+      <h2 id="br-h" class="brtitle"></h2>
+      <p class="brbody" id="brBody"></p>
+      <p class="sig" id="brSig"></p>
+    </article>
+    <div class="ledger">
+      <h3>The record, on Solana</h3>
+      <p class="small">Each line is a report's SHA-256 fingerprint, written as a memo transaction. Press verify to recompute it in your browser.</p>
+      <ol class="ledgerlist" id="ledgerlist"></ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============ OBSERVATORY ============ -->
+<section class="band" id="observatory" aria-labelledby="ob-h">
+  <div class="wrap">
+    <h2 id="ob-h" class="sec" data-k="obsTitle">Ironwood now holds nine in ten shielded ZEC.</h2>
+    <p class="intro">Five months after the Orchard pool was sealed, its coins are walking out one turnstile at a time and moving into Ironwood. These charts are built only from pool totals and turnstile flows.</p>
+    <div class="figs" id="figs"></div>
+    <div class="obs">
+      <figure class="chart wide">
+        <figcaption><b>Into and out of the fog, per day</b><span>ZEC · into the fog above the line, back out below</span></figcaption>
+        <svg id="chFlow" role="img" aria-label="Daily shielding and deshielding"></svg>
+        <div class="ctip" id="ctFlow"></div>
+      </figure>
+      <figure class="chart">
+        <figcaption><b>Orchard, sealed and draining</b><span>ZEC held, with projection at this pace</span></figcaption>
+        <svg id="chOrchard" role="img" aria-label="Orchard pool balance over time"></svg>
+        <div class="ctip" id="ctOrchard"></div>
+      </figure>
+      <figure class="chart">
+        <figcaption><b>Ironwood, the new pool</b><span>ZEC held</span></figcaption>
+        <svg id="chIron" role="img" aria-label="Ironwood pool balance over time"></svg>
+        <div class="ctip" id="ctIron"></div>
+      </figure>
+    </div>
+    <details class="tableview"><summary>Show the numbers as a table</summary><div class="scroll"><table class="stack" id="obsTable"></table></div></details>
+    <p class="note" id="obsNote"></p>
+  </div>
+</section>
+
+<!-- ============ PORTRAITS ============ -->
+<section class="band portraits" id="portraits" aria-labelledby="pt-h">
+  <div class="wrap">
+    <h2 id="pt-h" class="sec">Every day, the fog sits for its portrait.</h2>
+    <p class="intro">Each picture is drawn by code from that day's flows alone: trails for coins going in and out, rings for each pool's size, a coral thread for the day's largest crossing. The same day always draws the same picture. Holders will be able to collect them on Solana.</p>
+  </div>
+  <div class="gallery" id="gallery" tabindex="0" aria-label="Fog portraits, one per day"></div>
+  <div class="wrap galnav"><button class="btn ghost" id="gprev" aria-label="Previous portrait">←</button><button class="btn ghost" id="gnext" aria-label="Next portrait">→</button><span class="small" id="gcount"></span></div>
+</section>
+<dialog class="lightbox" id="lightbox"><div class="lbinner"><img id="lbimg" alt=""><div class="lbside"><h3 id="lbtitle"></h3><dl id="lbdl"></dl><div class="lbbtns"><a class="btn" id="lbopen" target="_blank" rel="noopener">Open full size</a><button class="btn ghost" id="lbcopy">Copy fingerprint</button><button class="btn ghost" id="lbclose">Close</button></div><p class="small">Collecting on Solana opens with the $FOG launch.</p></div></div></dialog>
+
+<!-- ============ TOKEN ============ -->
+<section class="band token" id="token" aria-labelledby="tk-h">
+  <div class="wrap">
+    <h2 id="tk-h" class="sec">$FOG pays for the watch, and burns a little each time.</h2>
+    <p class="intro">$FOG is a utility token on Solana. It unlocks real-time alerts, deep stats and custom watches. Free visitors see everything, fifteen minutes late.</p>
+    <div class="tiers" id="tiers"></div>
+    <div class="tokgrid">
+      <div>
+        <h3>Supply: 1,000,000,000 $FOG, fixed</h3>
+        <div class="alloc" id="alloc"></div>
+      </div>
+      <div>
+        <h3>Where every fee goes</h3>
+        <div class="feeflow" id="feeflow"></div>
+        <ul class="rules">
+          <li>No minting after launch. Mint authority is revoked on day one.</li>
+          <li>Team tokens: 12-month cliff, then 36 months of linear vesting, on-chain.</li>
+          <li>Liquidity tokens are locked for 24 months.</li>
+          <li>The burn happens on-chain, weekly, and is anchored next to the agents' reports.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="note">$FOG is not an investment and carries no claim on revenue or profit. Nothing on this page is financial advice. Token details are a draft and may change before launch.</p>
+  </div>
+</section>
+
+<!-- ============ PLEDGE ============ -->
+<section class="band pledge" id="pledge" aria-labelledby="pl-h">
+  <div class="wrap">
+    <h2 id="pl-h" class="pledgeh">What we will never do.</h2>
+    <ol class="never" id="never"></ol>
+    <p class="pledgesig">We map the fog. <em>We never look inside.</em></p>
+  </div>
+</section>
+
+<!-- ============ ROADMAP ============ -->
+<section class="band" id="roadmap" aria-labelledby="rm-h">
+  <div class="wrap">
+    <h2 id="rm-h" class="sec">The road through the fog.</h2>
+    <ol class="road" id="road"></ol>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="band" id="faq" aria-labelledby="fq-h">
+  <div class="wrap narrow">
+    <h2 id="fq-h" class="sec">Questions from the edge.</h2>
+    <div id="faqlist"></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot band">
+  <div class="wrap">
+    <div class="footgrid">
+      <div class="brand big"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><use href="#mark"/></svg><span>THE FOG</span></div>
+      <p>THE FOG reads public, aggregate Zcash data only: pool totals and the value crossing between the open chain and the shielded pools. It never tries to identify anyone. Not financial advice. Not affiliated with the Electric Coin Company, the Zcash Foundation, Shielded Labs or any wallet.</p>
+    </div>
+    <h3 class="srch">Sources</h3>
+    <ul class="sources" id="sources"></ul>
+    <p class="small" id="buildinfo"></p>
+  </div>
+</footer>
+
+<dialog class="trailer" id="trailer"><video id="trailerv" controls playsinline preload="none" poster="media/poster-trailer.jpg"><source src="media/trailer.mp4" type="video/mp4"></video><button class="btn ghost" id="trclose">Close</button></dialog>
+
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js","three/addons/":"./vendor/addons/"}}</script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

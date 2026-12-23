@@ -1,0 +1,67 @@
+// Words. Kept apart from code so the founder can edit them without touching anything else.
+export const CONTENT = {
+  voices: {
+    watchman: 'I count the doors, not the rooms.',
+    census: 'A crowd of millions is a good place to stand.',
+    cartographer: 'The open side is a city of glass. I draw its streets.',
+    herald: 'Here is what the fog did today, in words anyone can read.',
+  },
+  pools: {
+    ironwood: 'The newest shielded pool, live since block 3,428,143 on 28 July 2026. Its proof system was formally verified before launch.',
+    sapling: 'Shielded pool since 2018. Still open, slowly shrinking as people move to Ironwood.',
+    orchard: 'Sealed on 28 July 2026 after a flaw was found in its proof circuit. Coins can only leave, through the turnstile, where every exit is counted.',
+    sprout: 'The original 2016 pool. Closed to new deposits since the Canopy upgrade in 2020.',
+  },
+  tiers: [
+    { name: 'Free', req: 'No token needed', items: ['The whole map, the agents and the charts', 'Everything delayed by 15 minutes', 'Daily briefing and portraits'] },
+    { name: 'Holder', req: 'Hold 10,000 $FOG', hi: true, items: ['Real-time map and agent streams', 'Alerts for big turnstile moves and new highs', 'Full stats history and CSV export'] },
+    { name: 'Watcher', req: 'Hold 100,000 $FOG, or stake 25,000', items: ['Custom watches on aggregate thresholds', 'API access for bots and dashboards', 'Early mint of each day\u2019s fog portrait'] },
+  ],
+  alloc: [
+    { label: 'Fair launch & liquidity', note: 'Open launch on Solana; liquidity locked 24 months', pct: 45, acc: true },
+    { label: 'Community & rewards', note: 'Watcher staking, portrait drops, bounties', pct: 20 },
+    { label: 'Treasury', note: 'Agent compute, nodes, anchoring, audits', pct: 15 },
+    { label: 'Team', note: '12-month cliff, 36-month linear vest', pct: 15 },
+    { label: 'Advisors & grants', note: 'Zcash and Solana open-source work', pct: 5 },
+  ],
+  fees: [
+    { label: 'Bought back and burned', note: 'Weekly, on-chain, anchored with the reports', pct: 40, acc: true },
+    { label: 'Runs the watch', note: 'Nodes, agents, Solana memo fees', pct: 40 },
+    { label: 'Watcher stakers', note: 'Paid in $FOG for keeping the lights on', pct: 20 },
+  ],
+  never: [
+    ['Try to identify anyone.', 'No address clustering, no wallet fingerprinting, no guessing who is behind a coin.'],
+    ['Link coins across the fog.', 'We never match amounts or timing in and out of the pool to pair coins up. We publish only totals.'],
+    ['Publish an address watchlist.', 'Our watches work on pool-wide numbers, never on a person or a single address.'],
+    ['Sell or share data about people.', 'We hold none, so there is nothing to sell, leak or hand over.'],
+    ['Quietly change what our agents said.', 'Every report is fingerprinted on Solana. If we edited one, anyone could see it.'],
+    ['Pretend a simulation is live.', 'Every number on this site says where it came from: live, or simulated.'],
+  ],
+  road: [
+    { when: 'Now', title: 'The film and the demo', text: 'This site, the agent runtime, signed reports on Solana devnet, and a simulator seeded from real pool sizes.', now: true },
+    { when: 'Next', title: 'Live from a node', text: 'Our own Zebra node feeds real pool totals and turnstile flows, block by block.' },
+    { when: 'Then', title: '$FOG launch', text: 'Fair launch on Solana. Real-time tiers, alerts and custom watches switch on.' },
+    { when: 'Later', title: 'Collectible portraits', text: 'Each day\u2019s fog portrait can be minted once, by holders, on Solana.' },
+    { when: 'Always', title: 'Open the watchers', text: 'Agent code, keys and a public verifier, so anyone can check every report.' },
+  ],
+  faq: [
+    ['What is the shielded pool?', 'Zcash lets you hold coins in two ways. Transparent coins work like Bitcoin: anyone can see every payment. Shielded coins sit in a pool where payments are encrypted. The network checks they are valid without seeing who paid whom or how much.'],
+    ['What is a zero-knowledge proof?', 'A way to prove something is true without showing why. A shielded payment carries a small proof that says “this follows the rules: no coins were made from nothing, the sender had them.” The network checks the proof and learns nothing else.'],
+    ['If it is private, what can you possibly map?', 'The edges. Each time coins move between the open chain and a shielded pool, the total crossing is public, and each pool’s total size is public. That is our whole map: doors and totals, never rooms.'],
+    ['Why are there four pools?', 'Zcash has upgraded its privacy technology over time: Sprout (2016), Sapling (2018), Orchard (2022) and Ironwood (2026). Orchard was sealed in July 2026 after a flaw was found in its proof circuit; coins can only leave it, and they are moving to Ironwood.'],
+    ['Is this data live?', 'In this demo, the map replays a simulation that starts from the real pool sizes on 17 December 2026 and follows the real trend. The badge at the top always says which you are seeing. Once deployed with a Zcash node, it switches to live.'],
+    ['Why put reports on Solana?', 'So they can’t be rewritten. Each report’s fingerprint is written into a Solana transaction. Anyone can recompute the fingerprint and check it matches.'],
+    ['Could THE FOG be used to watch people?', 'No. It only ever reads pool totals and crossing totals, and we have pledged never to try. Privacy is the thing we are celebrating, not the thing we are trying to beat.'],
+    ['Is $FOG an investment?', 'No. It is a utility token that unlocks features. It gives no claim on revenue or profit. Nothing here is financial advice.'],
+  ],
+  sources: [
+    ['ZIP 208: shorter block target spacing (75 seconds)', 'https://zips.z.cash/zip-0208'],
+    ['ZIP 211: disabling Sprout pool deposits', 'https://zips.z.cash/zip-0211'],
+    ['The Block: Zcash activates Ironwood, new shielded pool after Orchard vulnerability (28 Jul 2026)', 'https://www.theblock.co/news/ecosystems/2026-07-28-zcash-ironwood-upgrade-launching-new-shielded-pool-after-orchard-vulnerability-409934'],
+    ['Galaxy Research: the Zcash Ironwood upgrade', 'https://www.galaxy.com/insights/research/zcash-ironwood-upgrade'],
+    ['Cointelegraph: Ironwood proof rules out undetectable counterfeiting bugs', 'https://cointelegraph.com/news/zcash-ironwood-proof-counterfeiting-orchard-flaw'],
+    ['ZecZcash: Zcash shielded pools, November 2026 data', 'https://zeczcash.com/blog/zcash-shielded-pools-november-2026'],
+    ['ZecWatch: shielded supply tops 5.1M (March 2026)', 'https://www.zecwatch.com/reports/zcash-network-report-2026-03-27'],
+    ['Solana Memo program', 'https://spl.solana.com/memo'],
+  ],
+};

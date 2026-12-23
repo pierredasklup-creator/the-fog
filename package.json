@@ -1,0 +1,30 @@
+{
+  "name": "the-fog",
+  "version": "1.0.0",
+  "description": "THE FOG: the only blockchain map with a blind spot",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test core/test/*.test.js",
+    "agents": "node core/scripts/run-agents.mjs",
+    "anchor": "node core/scripts/anchor-devnet.mjs",
+    "anchor:send": "node core/scripts/anchor-devnet.mjs --send",
+    "build": "node core/scripts/build-site.mjs",
+    "film": "node film/render.mjs --w 1280 --h 720 --fog 0.75 --out film/frames/land && node film/render.mjs --w 720 --h 1280 --fog 0.75 --out film/frames/port && node film/cards.mjs && bash film/encode.sh",
+    "check": "node film/check-site.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "@solana/web3.js": "^1.98.0",
+    "bs58": "^6.0.0",
+    "three": "^0.170.0"
+  },
+  "type": "module",
+  "devDependencies": {
+    "@fontsource/cormorant": "^5.1.0",
+    "@fontsource/jetbrains-mono": "^5.1.0",
+    "@fontsource/manrope": "^5.1.0"
+  }
+}
