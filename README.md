@@ -2,6 +2,8 @@
 
 **The only blockchain map with a blind spot.** Watch Zcash coins vanish into the shielded pool and come back out, but never see what happens inside.
 
+Live site: https://the-fog-seven.vercel.app · Every push to `main` redeploys it on Vercel (root directory `site`, no build step).
+
 This README is written for a founder, not an engineer. Technical notes are at the bottom.
 
 ---
